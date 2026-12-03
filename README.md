@@ -6,6 +6,8 @@
 
 </div>
 
+- 🔭 **Open to:** Senior .NET Developer roles in the UAE, Riyadh, and remote
+
 ---
 
 ## 💫 About Me
